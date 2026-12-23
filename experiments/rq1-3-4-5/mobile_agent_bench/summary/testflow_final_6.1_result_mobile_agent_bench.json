@@ -1,0 +1,14 @@
+{
+  "total_tasks": 100,
+  "total_exact_match_tasks": 88,
+  "exact_match_percentage": 0.88,
+  "average_prefix_match": 0.9395448717948718,
+  "total_correct_actions": 395,
+  "total_actions": 437,
+  "macro_average_precision": 0.9490833333333333,
+  "micro_average_precision": 0.9038901601830663,
+  "task_achieved": 90,
+  "total_tasks_completed": 89,
+  "task_completion_percentage": 0.89,
+  "task_not_done_but_end": 2
+}

@@ -112,6 +112,7 @@ Please note that in our evaluation, we use the ground truth for reference only. 
 - **AppAgent:** [Download](https://drive.google.com/file/d/1vTamXHFf70FelK2bAk6TBCjots2m22ZX/view)
 - **AndroidGen:** [Download](https://drive.google.com/file/d/1JmQlzZYdvwAVZIAxTNGG1FRXxgDhWEHm/view?usp=sharing)
 - **Autodroid:** We reused their replication package, available at [GitHub](https://github.com/autodroid-sys/artifacts/tree/main).
+- **VisiDroid:** [Download](https://drive.google.com/file/d/1HKP85cDDEQP8KPRHiMlgmgVvgcntSsCc/view?usp=sharing)
 
 ## Acknowledgments
 

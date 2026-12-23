@@ -1,0 +1,18 @@
+{
+  "total_tasks": 150,
+  "total_exact_match_tasks": 71,
+  "exact_match_percentage": 0.47333333333333333,
+  "average_prefix_match": 0.6232376142376143,
+  "total_correct_actions": 421,
+  "total_actions": 697,
+  "macro_average_precision": 0.6358253968253968,
+  "micro_average_precision": 0.6040172166427547,
+  "task_achieved": 73,
+  "total_tasks_completed": 72,
+  "task_completion_percentage": 0.48,
+  "task_not_done_but_end": 28,
+  "reported_prefix_match": 0.79,
+  "reported_macro_precision": 0.77,
+  "reported_metrics_source": "Submitted manuscript: experiments/major_revision_journal/paper_latex/sections/rq1-results.tex (RQ1 table)",
+  "reported_metrics_note": "Reported action metrics are transcribed from the submitted paper. They differ from the action metrics recomputed from the accompanying evaluation CSV; the reported values are not independently reproduced by this evaluation."
+}
